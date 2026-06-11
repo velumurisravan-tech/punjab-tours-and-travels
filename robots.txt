@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://d305rp5mnpzmcg.cloudfront.net/sitemap.xml

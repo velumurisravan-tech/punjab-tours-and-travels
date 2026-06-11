@@ -1,0 +1,5 @@
+[
+  { "id": "kashmir", "name": "Kashmir", "startingPrice": 32999, "bestSeason": "March to June, December to February", "description": "Perfect for family, honeymoon, and snow trips.", "topAttractions": ["Srinagar", "Gulmarg", "Pahalgam", "Sonamarg", "Dal Lake"] },
+  { "id": "manali", "name": "Manali", "startingPrice": 14999, "bestSeason": "October to June", "description": "Popular hill station for snow, adventure, and family holidays.", "topAttractions": ["Solang Valley", "Atal Tunnel", "Hadimba Temple", "Mall Road"] },
+  { "id": "rajasthan", "name": "Rajasthan", "startingPrice": 24999, "bestSeason": "October to March", "description": "Best for heritage, forts, desert, and cultural travel.", "topAttractions": ["Jaipur", "Udaipur", "Jodhpur", "Jaisalmer", "Pushkar"] }
+]

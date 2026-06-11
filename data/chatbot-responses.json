@@ -1,0 +1,20 @@
+[
+  {
+    "intent": "kashmir_packages",
+    "keywords": ["kashmir", "srinagar", "gulmarg", "pahalgam"],
+    "response": "Here are popular Kashmir packages from Delhi.",
+    "packages": ["delhi-kashmir-family-6d", "kashmir-honeymoon-5d", "kashmir-premium-7d"]
+  },
+  {
+    "intent": "honeymoon",
+    "keywords": ["honeymoon", "couple", "romantic"],
+    "response": "For honeymoon trips from Delhi, Kashmir, Manali, and Shimla are our top recommendations.",
+    "packages": ["kashmir-honeymoon-5d", "manali-honeymoon-5d", "shimla-romantic-4d"]
+  },
+  {
+    "intent": "budget_under_30000",
+    "keywords": ["under 30000", "budget", "cheap", "low cost"],
+    "response": "For trips under Rs. 30,000 from Delhi, Manali, Shimla, Rishikesh, and Jaipur are good options.",
+    "packages": ["delhi-manali-volvo-5d", "shimla-budget-4d", "rishikesh-weekend-3d"]
+  }
+]

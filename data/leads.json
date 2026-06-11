@@ -1,0 +1,5 @@
+[
+  { "name": "Neha Gupta", "phone": "98xxxx2101", "destination": "Kashmir", "budget": "Rs. 50,000", "travelDate": "2026-07-15", "status": "New" },
+  { "name": "Rohit Malhotra", "phone": "99xxxx8742", "destination": "Manali", "budget": "Rs. 30,000", "travelDate": "2026-08-04", "status": "Contacted" },
+  { "name": "Simran Kaur", "phone": "97xxxx5540", "destination": "Rajasthan", "budget": "Rs. 80,000", "travelDate": "2026-11-20", "status": "Quote Sent" }
+]
